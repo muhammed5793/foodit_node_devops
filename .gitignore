@@ -1,0 +1,59 @@
+# ----------------------
+# Node Modules
+# ----------------------
+node_modules/
+**/node_modules/
+
+# ----------------------
+# Build Folders
+# ----------------------
+build/
+dist/
+**/build/
+
+# ----------------------
+# Environment Files
+# ----------------------
+.env
+.env.*
+food-ecommerce/.env
+food-frontend/.env
+
+# ----------------------
+# Logs
+# ----------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------
+# Docker
+# ----------------------
+docker-data/
+mongo-data/
+
+# ----------------------
+# OS Files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# IDE Files
+# ----------------------
+.vscode/
+.idea/
+
+# ----------------------
+# Coverage
+# ----------------------
+coverage/
+
+# ----------------------
+# Temporary Files
+# ----------------------
+tmp/
+temp/
+*.swp
